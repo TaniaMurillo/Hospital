@@ -32,7 +32,7 @@ public class Doctores {
 
         Doctores doctor1 = new Doctores(id, edad, nombre, apellido, especialidad);
 
-        System.out.println("\nMostrar datos del doctor");
+        System.out.println("Mostrar datos del doctor");
         doctor1.mostrarDoctor();
 
         sc.close();

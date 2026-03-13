@@ -37,7 +37,7 @@ public class Pacientes {
 
         Pacientes paciente1 = new Pacientes(id, edad, nombre, apellido, enfermedad, altura);
 
-        System.out.println("\nDATOS DEL PACIENTE");
+        System.out.println("Datos Pacientes");
         paciente1.mostrarPaciente();
 
         sc.close();
